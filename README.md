@@ -1,17 +1,24 @@
 # Elidad Okpaleke
 
-**Full Stack Software Engineer**
+**Full Stack Software Engineer** · Lagos, Nigeria
 
-I build web platforms where data has to stay isolated, money style records have to balance, and integrations have to survive retries.
+I have 4+ years building multi tenant SaaS platforms, web applications, voice and telephony systems, and cloud commerce infrastructure.
+
+## Public code you can read
+
+Small examples with made up data. Tests and a secret scan run automatically on each push.
+
+* [Postgres RLS and Ledger Invariants](https://github.com/Elidad/postgres-rls-ledger-patterns): tenant isolation and balanced entries enforced in the database
+* [Idempotent Webhook Test Harness](https://github.com/Elidad/vitest-playwright-idempotency-lab): duplicate and concurrent delivery tested with Vitest and Playwright
 
 ## What I work with
 
-* **Frontend:** TypeScript and React 19
-* **Data:** PostgreSQL 16, Row Level Security, constraints and transactional integrity
-* **Reliability:** API and webhook design with idempotency, safe retries and signature checks
-* **Delivery:** CI/CD with automated checks before release
-* **Testing:** Vitest for unit and integration tests, Playwright for browser journeys
+* **Frontend:** React 19, TypeScript, JavaScript and Vite
+* **Backend:** Node.js, REST APIs, webhooks and OAuth
+* **Data:** PostgreSQL 16, Supabase, Row Level Security and double entry ledger design
+* **Delivery:** Docker, Linux, Cloudflare and CI/CD release checks
+* **Testing:** Vitest, Playwright and strict TypeScript
 
-## About my private work
+## Private work
 
-My commercial platforms are private under NDA, so their code is not published here. I am happy to talk through general engineering approaches.
+Commercial work I contribute to is private, so it is not published here. I am happy to talk through general engineering approaches.
