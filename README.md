@@ -23,4 +23,4 @@ Small examples with made up data. Tests and a secret scan run automatically on e
 
 ## Private work
 
-Commercial work I contribute to is private, so it is not published here. I am happy to talk through general engineering approaches.
+Commercial work I contribute to is private and covered by an NDA, so it is not published here. I am happy to talk through general engineering approaches.
