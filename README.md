@@ -11,6 +11,7 @@ Small examples with made up data. Tests and a secret scan run automatically on e
 * [Postgres RLS and Ledger Invariants](https://github.com/Elidad/postgres-rls-ledger-patterns): tenant isolation and balanced entries enforced in the database
 * [Idempotent Webhook Test Harness](https://github.com/Elidad/vitest-playwright-idempotency-lab): duplicate and concurrent delivery tested with Vitest and Playwright
 * [React 19 Optimistic Task Board](https://github.com/Elidad/react19-optimistic-task-board): instant screen updates with safe rollback, backed by a Node API in TypeScript
+* [Order Pricing Tracker](https://github.com/Elidad/order-pricing-tracker): safe money calculations and controlled order stages
 
 ## What I work with
 
